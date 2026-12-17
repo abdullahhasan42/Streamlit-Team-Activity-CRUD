@@ -4,3 +4,5 @@ This is a basic CRUD web application with an entry form in [Streamlit](https://s
 The application employs basic authentication using [Streamlit-Authenticator](https://github.com/mkhorasani/Streamlit-Authenticator) package to verify users before access.
 
 ![Homepage](https://github.com/H-Maher/Team/blob/master/img/homepage.png)
+
+<img src="https://hits.sh/github.com/abdullahhasan42/Streamlit-Team-Activity-CRUD.svg" width="1" height="1" alt="" />
